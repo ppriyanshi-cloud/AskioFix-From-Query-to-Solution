@@ -1,0 +1,8 @@
+{
+  "name": "AskioFix",
+  "description": "AI-powered college helpdesk and ticket management system for students and campus administration.\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

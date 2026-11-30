@@ -1,0 +1,26 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Firebase / Google Cloud service accounts, keys, and credentials
+*service-account*.json
+*serviceAccount*.json
+firebase-adminsdk-*.json
+google-services*.json
+credentials*.json
+*.pem
+*.key
+*.p12
+
+# Local SQLite database files
+data/
+*.db*
+
