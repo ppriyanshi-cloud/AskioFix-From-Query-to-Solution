@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# AskioFix – AI Powered College Helpdesk
 
-# Run and deploy your AI Studio app
+AskioFix is an AI-powered college helpdesk platform designed to simplify communication between students and college administration. It allows students to raise and track support tickets while providing an AI chatbot for assistance.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/62cdff69-f841-4b59-8319-c2b66645c904
+- Student and Admin Authentication
+- AI-powered Chatbot
+- Automated Ticket Generation
+- Ticket Tracking and Management
+- Email OTP Verification
+- PostgreSQL Database Integration
+
+## Live Demo
+
+https://askiofix-from-query-to-solution.onrender.com
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
-
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Configure the required environment variables.
+3. Start the application:
+   ```bash
+   npm run dev
+   ```
